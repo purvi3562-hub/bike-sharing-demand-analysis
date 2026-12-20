@@ -12,7 +12,7 @@ st.set_page_config(page_title="Bike-Sharing Demand Dashboard",layout="wide")
 def load_data(): return pd.read_csv("bikes_clean.csv", parse_dates=["date", "datetime"])
 
 @st.cache_resource
-def load_model(): return joblib.load("bike_demand_model.pkl")
+def load_model(): return joblib.load("bike_demand_model_compressed.pkl")
 
 bikes = load_data()
 model = load_model()
